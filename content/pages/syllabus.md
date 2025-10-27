@@ -26,19 +26,19 @@ This course investigates the relationship between urban architecture and politic
 
 Hurwit, Jeffrey M. *The Acropolis in the Age of Pericles*. Cambridge University Press, 2004. ISBN: 9780521527408.
 
-Samons II, Loren J., ed. *The Cambridge Companion to the Age of Pericles*. Cambridge University Press, 2007. ISBN: 9780521003896. \[Preview with [Google Books](http://books.google.com/books?id=QAePyZ_Z1WkC&pg=PAfrontcover)\]
+Samons II, Loren J., ed. *The Cambridge Companion to the Age of Pericles*. Cambridge University Press, 2007. ISBN: 9780521003896. \[Preview with {{% resource_link "522eec90-7ce7-4b73-846d-f152bd90d9ad" "Google Books" %}}\]
 
 For additional readings, please see the {{% resource_link "535cc74f-6d3d-a9e5-d74a-195c250ab244" "Readings" %}} section.
 
 ## Online Resources
 
-[Athenian Agora Excavations](http://www.agathe.gr/), the website of the American School of Classical Studies in Athens, who have been responsible for excavating the Agora for many decades now.
+{{% resource_link "37e59896-f508-432e-9f11-7cf23f648353" "Athenian Agora Excavations" %}}, the website of the American School of Classical Studies in Athens, who have been responsible for excavating the Agora for many decades now.
 
-[JSTOR](http://www.jstor.org/), the scholarly journal archive, including several relevant classical studies and archaeology journals.
+{{% resource_link "da4bc4e1-4d78-4ed4-9a0d-42e84638cb00" "JSTOR" %}}, the scholarly journal archive, including several relevant classical studies and archaeology journals.
 
-[The Perseus Digital Library](http://www.perseus.tufts.edu/) has a wealth of information relevant to our subject: ancient texts and translations, extensive photo archives of an impressive range of sites, and plenty of secondary material.
+{{% resource_link "7a48af5d-89ea-43b0-bb51-e05c6f9755d6" "The Perseus Digital Library" %}} has a wealth of information relevant to our subject: ancient texts and translations, extensive photo archives of an impressive range of sites, and plenty of secondary material.
 
-[The Stoa Consortium](https://blog.stoa.org/), 'A Consortium for Electronic Publication in the Humanities', with links to many projects of interest.
+{{% resource_link "e4106564-30e3-4d87-a0a1-9eb6e7226e2d" "The Stoa Consortium" %}}, 'A Consortium for Electronic Publication in the Humanities', with links to many projects of interest.
 
 ## Assessment
 
@@ -82,11 +82,11 @@ For further detail on the response papers and the research project, please see t
 
 ## The Writing and Communication Center
 
-[The Writing and Communication Center](http://cmsw.mit.edu/writing-and-communication-center/) offers ***free*** one-on-one professional advice from lecturers who are published writers about all types of academic, creative, and professional writing and about all aspects of oral presentations.
+{{% resource_link "0aca5abe-bfe4-474c-9288-b37abb4177ef" "The Writing and Communication Center" %}} offers ***free*** one-on-one professional advice from lecturers who are published writers about all types of academic, creative, and professional writing and about all aspects of oral presentations.
 
 ## Policy on Plagiarism
 
-Plagiarism - the use of another's intellectual work without acknowledgement - is a serious offense. Students who plagiarize will be liable to receive an F in the subject; and the case will be forwarded to the Office of Student Citizenship. Full acknowledgement for all information obtained from sources outside the classroom must be clearly stated in all written work submitted and in all oral presentations, including images or texts in other media as well as materials collected online. All ideas, arguments, and direct phrasings taken from someone else's work must be identified and properly footnoted. Quotations from other sources must be clearly marked as distinct from the student's own work. For further guidance on the proper forms of attribution, consult the style guides available in the [Writing and Communication Center](http://cmsw.mit.edu/writing-and-communication-center/), and [Academic Integrity at MIT: A Handbook for Students](http://integrity.mit.edu/).
+Plagiarism - the use of another's intellectual work without acknowledgement - is a serious offense. Students who plagiarize will be liable to receive an F in the subject; and the case will be forwarded to the Office of Student Citizenship. Full acknowledgement for all information obtained from sources outside the classroom must be clearly stated in all written work submitted and in all oral presentations, including images or texts in other media as well as materials collected online. All ideas, arguments, and direct phrasings taken from someone else's work must be identified and properly footnoted. Quotations from other sources must be clearly marked as distinct from the student's own work. For further guidance on the proper forms of attribution, consult the style guides available in the {{% resource_link "0aca5abe-bfe4-474c-9288-b37abb4177ef" "Writing and Communication Center" %}}, and {{% resource_link "52964961-deff-49e6-afda-00562b392455" "Academic Integrity at MIT: A Handbook for Students" %}}.
 
 ## Policy on Late Submission of Papers / Projects
 
