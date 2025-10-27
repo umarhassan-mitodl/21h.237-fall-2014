@@ -1,8 +1,6 @@
 ---
 content_type: page
 description: This section provides the schedule of readings by session and topic.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Readings
 ocw_type: CourseSection
@@ -12,7 +10,7 @@ uid: 535cc74f-6d3d-a9e5-d74a-195c250ab244
 
 \[H\] = Hurwit, Jeffrey M. _The Acropolis in the Age of Pericles_. Cambridge University Press, 2004. ISBN: 9780521527408.
 
-\[S\] = Samons II, Loren J., ed. _The Cambridge Companion to the Age of Pericles_. Cambridge University Press, 2007. ISBN: 9780521003896. \[Preview with [Google Books](http://books.google.com/books?id=QAePyZ_Z1WkC&pg=PAfrontcover)\]
+\[S\] = Samons II, Loren J., ed. _The Cambridge Companion to the Age of Pericles_. Cambridge University Press, 2007. ISBN: 9780521003896. \[Preview with {{% resource_link "522eec90-7ce7-4b73-846d-f152bd90d9ad" "Google Books" %}}\]
 
 {{< tableopen >}}
 {{< theadopen >}}
@@ -106,7 +104,7 @@ The Athenian Agora
 {{< tdopen >}}
 
 
-Millett, Paul. "Encounters in the Agora." Chapter 12 in _Kosmos: Essays in Order, Conflict and Community in Classical Athens_. Edited by Paul Cartledge, Paul Millett, and Sitta von Reden. Cambridge University Press, 2002. ISBN: 9780521525930. \[Preview with [Google Books](http://books.google.com/books?id=1TaEK1CgR9AC&pg=PA205=onepage)\]
+Millett, Paul. "Encounters in the Agora." Chapter 12 in _Kosmos: Essays in Order, Conflict and Community in Classical Athens_. Edited by Paul Cartledge, Paul Millett, and Sitta von Reden. Cambridge University Press, 2002. ISBN: 9780521525930. \[Preview with {{% resource_link "b26db595-70e7-46bf-b8a8-3401f293a4be" "Google Books" %}}\]
 
 \[S\] Kallet, Lisa. Chapter 3: The Athenian Economy.
 
@@ -236,7 +234,7 @@ The City Dionysia: The Theater and Festival of Dionysus
 
 \[S\] Henderson, Jeffrey. Chapter 7: Drama and Democracy.
 
-Osborne, Robin. "Competitive Festivals and the Polis: A Context for Dramatic Festivals at Athens." Chapter 8 in _Athenian Democracy_. Edited by P. J. Rhodes. Oxford University Press, 2004. ISBN: 9780195221404. \[Preview with [Google Books](http://books.google.com/books?id=GIEbW5w8klsC&pg=PA207=onepage)\]
+Osborne, Robin. "Competitive Festivals and the Polis: A Context for Dramatic Festivals at Athens." Chapter 8 in _Athenian Democracy_. Edited by P. J. Rhodes. Oxford University Press, 2004. ISBN: 9780195221404. \[Preview with {{% resource_link "3f9b1016-3d55-417f-ae53-7d82f651aa86" "Google Books" %}}\]
 
 
 {{< tdclose >}}
@@ -288,9 +286,9 @@ Gymnasia
 {{< tdopen >}}
 
 
-Wycherley, R. E. "[Peripatos: The Athenian Philosophical Scene–II](http://www.jstor.org/stable/640740)." _Greece & Rome_ 9, no. 1 (1962): 2–21.
+Wycherley, R. E. "{{% resource_link "bb7b6007-2afb-45df-8281-9da9d3d95d71" "Peripatos: The Athenian Philosophical Scene–II" %}}." _Greece & Rome_ 9, no. 1 (1962): 2–21.
 
-Fisher, Nick. "Gymnasia and the Democratic Values of Leisure." Chapter 6 in _Kosmos: Essays in Order, Conflict and Community in Classical Athens_. Edited by Paul Cartledge, Paul Millett, and Sitta von Reden. Cambridge University Press, 2002. ISBN: 9780521525930. \[Preview with [Google Books](http://books.google.com/books?id=1TaEK1CgR9AC&pg=PA84=onepage)\]
+Fisher, Nick. "Gymnasia and the Democratic Values of Leisure." Chapter 6 in _Kosmos: Essays in Order, Conflict and Community in Classical Athens_. Edited by Paul Cartledge, Paul Millett, and Sitta von Reden. Cambridge University Press, 2002. ISBN: 9780521525930. \[Preview with {{% resource_link "4c745364-f206-43ad-86e1-d837f9defa33" "Google Books" %}}\]
 
 
 {{< tdclose >}}
@@ -308,9 +306,9 @@ Greek Domestic Space
 
 Tsakirgis, Barbara. "Living Near the Agora: Houses and Households in Central Athens." In _The Athenian Agora: New Perspectives on an Ancient Site_. Edited by John McK. Camp II and Craig A. Mauzy. American School of Classical Studies at Athens, 2010. ISBN: 9783805340823.
 
-Jameson, Michael. "Private Space and the Greek City." Chapter 7 in _The Greek City: From Homer to Alexander_. Edited by Oswyn Murray and Simon Price. Clarendon Press, 1991. ISBN: 9780198147916. \[Preview with [Google Books](http://books.google.com/books?id=A1t8DIkBpxUC&pg=PA171=onepage)\]
+Jameson, Michael. "Private Space and the Greek City." Chapter 7 in _The Greek City: From Homer to Alexander_. Edited by Oswyn Murray and Simon Price. Clarendon Press, 1991. ISBN: 9780198147916. \[Preview with {{% resource_link "a5f986f8-05b0-4994-b278-4786ee80f422" "Google Books" %}}\]
 
-Nevett, Lisa C. "A Space for 'Hurling the Furniture'? Architecture and the Development of Greek Domestic Symposia." Chapter 3 in _Domestic Space in Classical Antiquity_. Cambridge University Press, 2010. ISBN: 9780521789455. \[Preview with [Google Books](http://books.google.com/books?id=ru0jXj6A_9IC&pg=PA43=onepage)\]
+Nevett, Lisa C. "A Space for 'Hurling the Furniture'? Architecture and the Development of Greek Domestic Symposia." Chapter 3 in _Domestic Space in Classical Antiquity_. Cambridge University Press, 2010. ISBN: 9780521789455. \[Preview with {{% resource_link "8bde4b1e-1b5e-4968-8b75-b1feca8a8c7e" "Google Books" %}}\]
 
 
 {{< tdclose >}}
@@ -376,7 +374,7 @@ Pythian Apollo and the Delphic Oracle
 {{< tdopen >}}
 
 
-Lloyd-Jones, Hugh. "[The Delphic Oracle](http://dx.doi.org/10.1017/S0017383500018283)." _Greece & Rome_ 23, no. 1 (1976): 60–73.
+Lloyd-Jones, Hugh. "{{% resource_link "5a6619da-62f0-4770-844a-5453c9d61a73" "The Delphic Oracle" %}}." _Greece & Rome_ 23, no. 1 (1976): 60–73.
 
 Scott, Michael. "Oracle." Chapter 1 in _Delphi: A History of the Center of the Ancient World_. Princeton University Press, 2015. ISBN: 9780691169842.
 

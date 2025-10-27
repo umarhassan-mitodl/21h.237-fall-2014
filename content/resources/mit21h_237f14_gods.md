@@ -5,8 +5,6 @@ description: This resource contains information regarding the Athenians and thei
 file: /courses/21h-237-the-city-of-athens-in-the-age-of-pericles-fall-2014/73d99b216860b40fc5eea76e2f87b08b_MIT21H_237F14_Gods.pdf
 file_size: 1639924
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

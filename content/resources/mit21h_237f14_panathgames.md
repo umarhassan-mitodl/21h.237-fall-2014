@@ -5,8 +5,6 @@ description: This resource contains information regarding research project examp
 file: /courses/21h-237-the-city-of-athens-in-the-age-of-pericles-fall-2014/46d5165535bbad17aa2fef81328f50d7_MIT21H_237F14_PanathGames.pdf
 file_size: 150977
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

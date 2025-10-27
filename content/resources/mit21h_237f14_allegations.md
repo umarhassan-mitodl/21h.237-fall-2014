@@ -5,8 +5,6 @@ description: This resource contains information regarding research project examp
 file: /courses/21h-237-the-city-of-athens-in-the-age-of-pericles-fall-2014/be469fa24138dc54802056558f836434_MIT21H_237F14_Allegations.pdf
 file_size: 426085
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

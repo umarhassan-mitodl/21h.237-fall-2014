@@ -4,8 +4,6 @@ description: This resource contains information regarding class test information
 file: /courses/21h-237-the-city-of-athens-in-the-age-of-pericles-fall-2014/c966fbb986f1a934e9b61cf61214d79f_MIT21H_237F14_TestInfo.pdf
 file_size: 582062
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

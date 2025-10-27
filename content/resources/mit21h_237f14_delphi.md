@@ -5,8 +5,6 @@ description: 'This resource contains information regarding the city of athens - 
 file: /courses/21h-237-the-city-of-athens-in-the-age-of-pericles-fall-2014/fe2e87ce50afa7fea21cd16d3300be47_MIT21H_237F14_Delphi.pdf
 file_size: 7468369
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
